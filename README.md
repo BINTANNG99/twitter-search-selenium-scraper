@@ -61,3 +61,9 @@ Direktori `data/` tidak disimpan sebagai folder kosong. Program membuatnya sendi
 
 - Selenium Project. *Chromium Options — Selenium Python API*. https://www.selenium.dev/selenium/docs/api/py/selenium_webdriver_chromium/selenium.webdriver.chromium.options.html
 - Python Software Foundation. *csv — CSV File Reading and Writing*. https://docs.python.org/3/library/csv.html
+
+## Merged experiments
+
+Related experiments from earlier repositories were consolidated here. Each is preserved with its full commit history on its own branch:
+
+- [`merged/twitter-search-scraper-selenium`](https://github.com/BINTANNG99/twitter-search-selenium-scraper/tree/merged/twitter-search-scraper-selenium), formerly `BINTANNG99/twitter-search-scraper-selenium`
